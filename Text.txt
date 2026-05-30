@@ -1,0 +1,5 @@
+conda install -c conda-forge kaggle # To download kaggle library in miniconda3
+or 
+pip install kaggle # To download kaggle library using python
+
+kaggle datasets download -d kolawale/focusing-on-mobile-app-or-website # download dataset
